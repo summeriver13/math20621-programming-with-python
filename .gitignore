@@ -6,3 +6,6 @@ practice_paper_3(1).pdf
 # paper 2 自测生成的临时文件
 practice_readings.txt
 practice_readings_bad.txt
+
+# 本地临时目录
+tmp/
