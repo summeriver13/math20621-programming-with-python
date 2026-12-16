@@ -7,3 +7,7 @@ MATH20621 随堂测试练习卷，共 3 套，每套 4 题、40 分。
 | [Practice Paper 1](practice-paper-1/README.md) | 圆锥体积、回文、异位词分组、数字转英文 | [solution.py](practice-paper-1/solution.py) |
 | [Practice Paper 2](practice-paper-2/README.md) | 等比数列求和、文件读取、文本折行、括号匹配 | [solution.py](practice-paper-2/solution.py) |
 | [Practice Paper 3](practice-paper-3/README.md) | 闰年、二维列表裁剪、最高均分、约瑟夫环 | [solution.py](practice-paper-3/solution.py) |
+
+## 复习资料
+
+- [study-notes.md](study-notes.md)：考试形式、算法分类、Python 语法、数据结构与易错点总结
