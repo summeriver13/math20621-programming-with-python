@@ -10,4 +10,7 @@ MATH20621 随堂测试练习卷，共 3 套，每套 4 题、40 分。
 
 ## 复习资料
 
-- [study-notes.md](study-notes.md)：考试形式、算法分类、Python 语法、数据结构与易错点总结
+- [习题项目与考试形式](../../README.md)
+- [Python 语法](../../../syntax/README.md)
+- [算法](../../../algorithms/README.md)
+- [数据结构](../../../data-structures/README.md)
