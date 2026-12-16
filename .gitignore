@@ -1,7 +1,8 @@
-# 现有练习材料，不入库
+# 原题 PDF 只在本地保存，不入库
 practice_paper_1(1).pdf
-practice_paper_1_solutions(1).py
 practice_paper_2(1).pdf
-practice_paper_2_solutions(1).py
 practice_paper_3(1).pdf
-practice_paper_3_solutions(1).py
+
+# paper 2 自测生成的临时文件
+practice_readings.txt
+practice_readings_bad.txt
